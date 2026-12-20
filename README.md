@@ -53,4 +53,4 @@ I like software that does one job well, works without an account and stays out o
 
 ## Get in touch
 
-[skrollmates.com](https://skrollmates.com) · [hello@skrollmates.com](mailto:hello@skrollmates.com) · [LinkedIn](https://www.linkedin.com/company/skrollmates) · [X](https://x.com/skrollmates_in)
+[skrollmates.com](https://skrollmates.com) · [hello@skrollmates.com](mailto:hello@skrollmates.com) · [LinkedIn](https://www.linkedin.com/in/manojbarma/) · [Skrollmates on X](https://x.com/skrollmates_in)
