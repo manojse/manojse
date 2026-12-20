@@ -10,7 +10,7 @@ I like software that does one job well, works without an account and stays out o
 ## What I do
 
 - **Architecture and backend:** designing and building APIs and web applications, mainly in Go, PHP and MySQL
-- **Lending products:** as Senior Technical Lead, I led design and development for SME, home, two-wheeler and property loans, salary advance and supply chain finance
+- **Lending products:** I've led design and development for SME, home, two-wheeler and property loans, salary advance and supply chain finance
 - **Leading teams:** I joined KreditBee as a software engineer and have since led cross-functional teams
 
 ## Chrome extensions
