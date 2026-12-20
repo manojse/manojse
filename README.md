@@ -1,11 +1,17 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" alt="Manoj Barma. Senior Technical Lead, Bangalore. I build small, focused tools that run in your browser." width="100%">
+  <img src="assets/banner-light.svg" alt="Manoj Barma. System Architect, Bengaluru. I build small, focused tools that run in your browser." width="100%">
 </picture>
 
-Hi, I'm Manoj. By day I'm a Senior Technical Lead at KreditBee. In my own time I build Chrome extensions and web tools under the name [Skrollmates](https://skrollmates.com).
+Hi, I'm Manoj. I'm a System Architect at KreditBee, where I've worked on lending products since 2018. In my own time I build Chrome extensions and web tools under the name [Skrollmates](https://skrollmates.com).
 
 I like software that does one job well, works without an account and stays out of your way.
+
+## What I do
+
+- **Architecture and backend:** designing and building APIs and web applications, mainly in Go, PHP and MySQL
+- **Lending products:** as Senior Technical Lead, I led design and development for SME, home, two-wheeler and property loans, salary advance and supply chain finance
+- **Leading teams:** I joined KreditBee as a software engineer and have since led cross-functional teams
 
 ## Chrome extensions
 
@@ -49,7 +55,7 @@ I like software that does one job well, works without an account and stays out o
 
 ## What I work with
 
-`JavaScript` `Go` `Python` `AWS` `Cloudflare` `Chrome Extensions (Manifest V3)`
+`Go` `PHP` `MySQL` `JavaScript` `HTML/CSS` `Python` `AWS` `Cloudflare` `Chrome Extensions (Manifest V3)`
 
 ## Get in touch
 
